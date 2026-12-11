@@ -1,0 +1,13 @@
+- Adreshouding heeft attribuut DatumAanvangAdrestijdlijn om aan te kunnen geven dat iemand in toekomst op ander adres woont.
+- AnderInkomen.categorie heeft nieuwe definitie: "Het soort ander inkomen. Toeslagen betreffen hier de toeslagen volgens PW wet 31.2 (Huur-, zorg-, kinderopvangtoeslag en kindgebonden budget)"
+- AnderInkomen.categorie heeft twee nieuwe opties namelijk Fiscale toeslagen (11) en Periodiek ontvangen lijfrente (12)
+- NederlandsStraatadres.AanduidingBijHuisnummer verwijderd. Wordt niet meer bijgehouden door gemeenten
+- OuderKind heeft attributen DatumAanvangRelatie en DatumEindeRelatie
+- Medebewoner heeft attributen DatumAanvangRelatie en DatumEindeRelatie
+- Partner heeft attribut DatumEindeRelatie
+- Persoon.Anummer en Persoon.Geboortedatum verwijderd. Moet opgevraagd worden uit bron.
+	- Zelde voor Kind.Geboortedatum
+- Profiel.Vermogenscomponent toegevoegd om individuele vermogenscomponenten op te kunnen nemen. Dit zoals is gedaan bij koppelvlak aanvragen.
+	- Ook toegevoegd met zelfde reden: BankrekeningVermogen, Motorvoertuig, waardepeiling
+- Verblijfstitel kent nieuwe titels vanwegen twee statusbeleid namelijk: - Verordening (EU) 2024/1348, art 26, asielwens, in procedure asiel (50)- Verordening (EU) 2024/1348, art 35 lid 4, in niet versnelde procedure asiel (51)- Verordening (EU) 2024/1348, art 42.1, a t/m f, in versnelde procedure asiel (52)- Verordening (EU) 2024/1348, art 42.1, g t/m j, in versnelde procedure asiel (53)- Vw 2000 na EU-Pact, art 29, lid 1, asiel vluchteling (54)- Vw 2000 na EU-Pact, art 29a, lid 1, asiel subsidiair beschermde (55)- Vw 2000 na EU-Pact, art 29b, 29c, 29d, asiel gezinslid internationaal beschermde (56)
+- CodeFunctieAdres zijn alleen optie A en C opgenomen. Andere opties zijn niet toegestaan.
